@@ -1,8 +1,8 @@
 {
   "holidays": {
-    "generatedAtUtc": "2026-11-24T00:26:43Z",
+    "generatedAtUtc": "2026-11-30T14:54:49Z",
     "source": "exchange_calendars+overrides",
-    "exchangeCalendarsVersion": "4.13.3",
+    "exchangeCalendarsVersion": "4.13.4",
     "window": {
       "startDate": "2026-01-01",
       "endDate": "2027-12-31"
@@ -11,7 +11,7 @@
     "byMarket": {
       "nyse": {
         "mic": "XNYS",
-        "calendarLastSession": "2027-11-23",
+        "calendarLastSession": "2027-11-30",
         "count": 23,
         "minDate": "2026-01-01",
         "maxDate": "2027-12-24"
@@ -25,14 +25,14 @@
       },
       "twse": {
         "mic": "XTAI",
-        "calendarLastSession": "2027-11-23",
+        "calendarLastSession": "2027-11-30",
         "count": 33,
         "minDate": "2026-01-01",
         "maxDate": "2027-10-25"
       },
       "krx": {
         "mic": "XKRX",
-        "calendarLastSession": "2027-11-23",
+        "calendarLastSession": "2027-11-30",
         "count": 32,
         "minDate": "2026-01-01",
         "maxDate": "2027-12-31"
@@ -46,7 +46,7 @@
       },
       "chile": {
         "mic": "XSGO",
-        "calendarLastSession": "2027-11-23",
+        "calendarLastSession": "2027-11-30",
         "count": 26,
         "minDate": "2026-01-01",
         "maxDate": "2027-12-31"
@@ -54,12 +54,12 @@
     }
   },
   "events": {
-    "generatedAtUtc": "2026-11-24T00:28:22Z",
+    "generatedAtUtc": "2026-11-30T14:54:49Z",
     "source": "verified-seed+pboc-rule+faireconomy",
-    "totalCount": 124,
+    "totalCount": 123,
     "byMarket": {
       "nyse": {
-        "count": 47,
+        "count": 46,
         "minDate": "2026-09-16",
         "maxDate": "2027-12-10"
       },
