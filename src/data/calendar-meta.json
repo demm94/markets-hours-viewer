@@ -1,6 +1,6 @@
 {
   "holidays": {
-    "generatedAtUtc": "2026-12-07T14:42:24Z",
+    "generatedAtUtc": "2026-12-14T20:26:35Z",
     "source": "exchange_calendars+overrides",
     "exchangeCalendarsVersion": "4.13.4",
     "window": {
@@ -11,7 +11,7 @@
     "byMarket": {
       "nyse": {
         "mic": "XNYS",
-        "calendarLastSession": "2027-12-07",
+        "calendarLastSession": "2027-12-14",
         "count": 23,
         "minDate": "2026-01-01",
         "maxDate": "2027-12-24"
@@ -25,14 +25,14 @@
       },
       "twse": {
         "mic": "XTAI",
-        "calendarLastSession": "2027-12-07",
+        "calendarLastSession": "2027-12-14",
         "count": 33,
         "minDate": "2026-01-01",
         "maxDate": "2027-10-25"
       },
       "krx": {
         "mic": "XKRX",
-        "calendarLastSession": "2027-12-07",
+        "calendarLastSession": "2027-12-14",
         "count": 32,
         "minDate": "2026-01-01",
         "maxDate": "2027-12-31"
@@ -46,7 +46,7 @@
       },
       "chile": {
         "mic": "XSGO",
-        "calendarLastSession": "2027-12-07",
+        "calendarLastSession": "2027-12-14",
         "count": 26,
         "minDate": "2026-01-01",
         "maxDate": "2027-12-31"
@@ -54,12 +54,12 @@
     }
   },
   "events": {
-    "generatedAtUtc": "2026-12-07T14:42:25Z",
+    "generatedAtUtc": "2026-12-14T20:26:35Z",
     "source": "verified-seed+pboc-rule+faireconomy",
-    "totalCount": 125,
+    "totalCount": 124,
     "byMarket": {
       "nyse": {
-        "count": 48,
+        "count": 47,
         "minDate": "2026-09-16",
         "maxDate": "2027-12-10"
       },

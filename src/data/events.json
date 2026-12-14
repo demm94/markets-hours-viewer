@@ -288,37 +288,6 @@
     "timestampUtc": "2026-12-04T13:30:00Z"
   },
   {
-    "id": "nyse-federal-funds-rate-2026-12-09",
-    "marketId": "nyse",
-    "title": "Federal Funds Rate",
-    "description": "Indicador macroeconómico (USD).",
-    "category": "gdp",
-    "importance": "high",
-    "timestampUtc": "2026-12-09T19:00:00Z",
-    "forecast": "4.25%",
-    "previous": "4.00%"
-  },
-  {
-    "id": "nyse-fomc-economic-projections-2026-12-09",
-    "marketId": "nyse",
-    "title": "FOMC Economic Projections",
-    "description": "Indicador macroeconómico (USD).",
-    "category": "central_bank",
-    "importance": "high",
-    "timestampUtc": "2026-12-09T19:00:00Z"
-  },
-  {
-    "id": "nyse-core-cpi-mm-2026-12-10",
-    "marketId": "nyse",
-    "title": "Core CPI m/m",
-    "description": "Indicador macroeconómico (USD).",
-    "category": "inflation",
-    "importance": "high",
-    "timestampUtc": "2026-12-10T13:30:00Z",
-    "forecast": "3.7%",
-    "previous": "3.7%"
-  },
-  {
     "id": "us-cpi-dec-2026",
     "marketId": "nyse",
     "title": "IPC de EE.UU. (Inflación)",
@@ -328,6 +297,17 @@
     "timestampUtc": "2026-12-11T13:30:00Z"
   },
   {
+    "id": "nyse-core-ppi-mm-2026-12-15",
+    "marketId": "nyse",
+    "title": "Core PPI m/m",
+    "description": "Indicador macroeconómico (USD).",
+    "category": "inflation",
+    "importance": "high",
+    "timestampUtc": "2026-12-15T13:30:00Z",
+    "forecast": "-0.2%",
+    "previous": "0.3%"
+  },
+  {
     "id": "cl-tpm-dec-2026",
     "marketId": "chile",
     "title": "Reunión de Política Monetaria (RPM) Banco Central de Chile",
@@ -335,6 +315,17 @@
     "category": "central_bank",
     "importance": "high",
     "timestampUtc": "2026-12-15T21:00:00Z"
+  },
+  {
+    "id": "nyse-core-retail-sales-mm-2026-12-16",
+    "marketId": "nyse",
+    "title": "Core Retail Sales m/m",
+    "description": "Indicador macroeconómico (USD).",
+    "category": "gdp",
+    "importance": "high",
+    "timestampUtc": "2026-12-16T13:30:00Z",
+    "forecast": "0.0%",
+    "previous": "0.2%"
   },
   {
     "id": "us-fomc-dec-2026",
